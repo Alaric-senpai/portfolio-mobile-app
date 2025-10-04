@@ -8,38 +8,52 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        border: 'hsl(var(--border))',
-        input: 'hsl(var(--input))',
-        ring: 'hsl(var(--ring))',
-        background: 'hsl(var(--background))',
-        foreground: 'hsl(var(--foreground))',
+        // --- BASE COLORS (Background, Text, Border) ---
+        // Deep Charcoal Background (#101010)
+        background: 'hsl(0 0% 6%)', 
+        // White Text (#FFFFFF)
+        foreground: 'hsl(0 0% 100%)', 
+        // Divider/Line Gray (#252525)
+        border: 'hsl(0 0% 14%)',
+        input: 'hsl(0 0% 14%)',
+        ring: 'hsl(0 0% 14%)',
+
+        // --- ACCENT & INTERACTIVE COLORS ---
+        // Vibrant Green (#00CC44) from the FAB/Contribution Graph
         primary: {
-          DEFAULT: 'hsl(var(--primary))',
-          foreground: 'hsl(var(--primary-foreground))',
+          DEFAULT: 'hsl(140 100% 40%)',
+          foreground: 'hsl(0 0% 100%)', // White text on Green
         },
+        // Medium Green (#009933) - can be used as a secondary shade
         secondary: {
-          DEFAULT: 'hsl(var(--secondary))',
-          foreground: 'hsl(var(--secondary-foreground))',
+          DEFAULT: 'hsl(140 100% 30%)',
+          foreground: 'hsl(0 0% 100%)',
         },
+        // Destructive color is typically red, we'll keep a standard dark mode red.
         destructive: {
-          DEFAULT: 'hsl(var(--destructive))',
-          foreground: 'hsl(var(--destructive-foreground))',
+          DEFAULT: 'hsl(0 63.2% 38.3%)',
+          foreground: 'hsl(0 0% 100%)',
         },
-        muted: {
-          DEFAULT: 'hsl(var(--muted))',
-          foreground: 'hsl(var(--muted-foreground))',
-        },
+        // Tech Chip Blue (#007AFF)
         accent: {
-          DEFAULT: 'hsl(var(--accent))',
-          foreground: 'hsl(var(--accent-foreground))',
+          DEFAULT: 'hsl(214 100% 48%)',
+          foreground: 'hsl(0 0% 100%)',
+        },
+        
+        // --- UI/CARD COLORS ---
+        // Secondary Text/Muted Foreground (#B0B0B0)
+        muted: {
+          DEFAULT: 'hsl(0 0% 14%)', // Using border/input color for muted background
+          foreground: 'hsl(0 0% 69%)', 
+        },
+        // Card/Popover Background (#1A1A1A)
+        card: {
+          DEFAULT: 'hsl(0 0% 10%)',
+          foreground: 'hsl(0 0% 100%)',
         },
         popover: {
-          DEFAULT: 'hsl(var(--popover))',
-          foreground: 'hsl(var(--popover-foreground))',
-        },
-        card: {
-          DEFAULT: 'hsl(var(--card))',
-          foreground: 'hsl(var(--card-foreground))',
+          DEFAULT: 'hsl(0 0% 10%)',
+          foreground: 'hsl(0 0% 100%)',
         },
       },
       borderRadius: {
